@@ -1,0 +1,9 @@
+# Ignorar carpetas de JetBrains
+.idea/
+
+# Ignorar carpetas de compilación (Maven, Gradle, Rust, etc.)
+target/
+
+# Por si aparecen en subdirectorios
+**/.idea/
+**/target/
